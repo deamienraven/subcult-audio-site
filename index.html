@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUBCULT AUDIO | Premium Dark Urban Soundscapes</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        blood: '#ff0000',
+                        shadow: '#050505',
+                        silver: '#e5e7eb',
+                        dark: '#0a0a0a',
+                        coal: '#111111',
+                        crimson: '#dc2626',
+                        neon: '#00ff9d'
+                    },
+                    fontFamily: {
+                        'syne': ['Syne', 'sans-serif'],
+                        'grotesk': ['Space Grotesk', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-black text-silver font-grotesk antialiased overflow-x-hidden">
+    <custom-navbar></custom-navbar>
+    
+    <main>
+        <!-- Hero Section - Inspired by Crowsnest -->
+        <section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-black via-coal to-shadow">
+            <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fiber.png')] opacity-30"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-black/50 to-black z-10"></div>
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[90vw] h-[70vh] bg-gradient-radial from-blood/10 via-transparent to-transparent blur-3xl"></div>
+            
+            <div class="relative z-20 text-center px-4 max-w-6xl mx-auto">
+                <div class="inline-block mb-8 px-6 py-2 bg-blood/10 border border-blood/30 rounded-full backdrop-blur-sm">
+                    <span class="text-blood text-sm tracking-widest font-bold">DARK URBAN SOUNDSCAPES</span>
+                </div>
+                <h1 class="text-6xl md:text-9xl font-bold mb-8 tracking-tighter leading-[0.9]">
+                    <span class="bg-gradient-to-r from-blood via-crimson to-neon bg-clip-text text-transparent">SUB CULT</span>
+                    <br>
+                    <span class="text-silver/90">AUDIO</span>
+                </h1>
+                <p class="text-xl md:text-3xl mb-12 max-w-3xl mx-auto font-light text-silver/70 leading-relaxed">
+                    Premium dark sound design for the underground producer. Crafted in the shadows.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-6 justify-center items-center">
+                    <a href="#products" class="group relative overflow-hidden bg-gradient-to-r from-black to-coal border border-blood/40 hover:border-blood px-12 py-5 text-lg font-bold tracking-widest transition-all duration-500 hover:scale-105">
+                        <span class="relative z-10 text-blood group-hover:text-white transition-colors">EXPLORE PACKS</span>
+                        <div class="absolute inset-0 bg-gradient-to-r from-blood/0 via-blood/20 to-blood/0 -translate-x-full group-hover:translate-x-full transition-transform duration-700"></div>
+                    </a>
+                    <a href="#" class="group border border-silver/20 bg-black/50 hover:bg-black px-10 py-5 text-lg font-bold tracking-widest text-silver hover:text-white transition-all duration-300">
+                        LISTEN DEMOS
+                        <i data-feather="play-circle" class="inline-block w-5 h-5 ml-2 group-hover:scale-110 transition-transform"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+                <i data-feather="chevron-down" class="w-8 h-8 text-blood/50"></i>
+            </div>
+        </section>
+><!-- Products Section -->
+        <section id="products" class="py-28 px-4">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-4xl md:text-5xl font-bold mb-20 text-center tracking-tight">
+                    <span class="bg-gradient-to-r from-blood to-silver bg-clip-text text-transparent">SIGNATURE PACKS</span>
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                    <!-- Product 1 -->
+                    <div class="group relative overflow-hidden rounded-2xl border border-silver border-opacity-5 hover:border-opacity-30 transition-all duration-500 bg-gradient-to-b from-black to-shadow">
+                        <div class="h-72 overflow-hidden relative">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent z-10"></div>
+                            <img src="http://static.photos/urban/640x360/10" alt="Urban Sample Pack" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 z-20">
+                                <span class="bg-blood text-shadow text-xs font-bold px-3 py-1 rounded-full">HOT</span>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold mb-3">URBAN GRIT VOL.1</h3>
+                            <p class="text-silver text-opacity-70 mb-6 leading-relaxed">Raw street‑recorded samples, field recordings, and gritty textures</p>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-blood font-bold text-2xl">$49</span>
+                                    <span class="text-silver text-opacity-50 text-sm line-through ml-2">$69</span>
+                                </div>
+                                <button class="bg-gradient-to-r from-blood to-black hover:from-black hover:to-blood text-shadow px-5 py-3 text-sm font-medium tracking-wider rounded-full transition-all duration-300 hover:scale-105">
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 2 -->
+                    <div class="group relative overflow-hidden rounded-2xl border border-silver border-opacity-5 hover:border-opacity-30 transition-all duration-500 bg-gradient-to-b from-black to-shadow">
+                        <div class="h-72 overflow-hidden relative">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent z-10"></div>
+                            <img src="http://static.photos/cityscape/640x360/21" alt="Synth Pack" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold mb-3">NEON SYNTHESIZERS</h3>
+                            <p class="text-silver text-opacity-70 mb-6 leading-relaxed">Future‑wave synth presets and arpeggios for modern production</p>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-blood font-bold text-2xl">$79</span>
+                                </div>
+                                <button class="bg-gradient-to-r from-blood to-black hover:from-black hover:to-blood text-shadow px-5 py-3 text-sm font-medium tracking-wider rounded-full transition-all duration-300 hover:scale-105">
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Product 3 -->
+                    <div class="group relative overflow-hidden rounded-2xl border border-silver border-opacity-5 hover:border-opacity-30 transition-all duration-500 bg-gradient-to-b from-black to-shadow">
+                        <div class="h-72 overflow-hidden relative">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black to-transparent z-10"></div>
+                            <img src="http://static.photos/technology/640x360/33" alt="Complete Bundle" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                            <div class="absolute top-4 left-4 z-20">
+                                <span class="bg-silver text-black text-xs font-bold px-3 py-1 rounded-full">BUNDLE</span>
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold mb-3">SUB CULT COMPLETE</h3>
+                            <p class="text-silver text-opacity-70 mb-6 leading-relaxed">All our packs + exclusive content. Everything for your sonic arsenal.</p>
+                            <div class="flex justify-between items-center">
+                                <div>
+                                    <span class="text-blood font-bold text-2xl">$129</span>
+                                    <span class="text-silver text-opacity-50 text-sm line-through ml-2">$199</span>
+                                </div>
+                                <button class="bg-gradient-to-r from-blood to-black hover:from-black hover:to-blood text-shadow px-5 py-3 text-sm font-medium tracking-wider rounded-full transition-all duration-300 hover:scale-105">
+                                    ADD TO CART
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+</div>
+            </div>
+        </section>
+        <!-- About Section - Dark Minimal -->
+        <section class="py-40 px-4 relative overflow-hidden bg-black">
+            <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-blood to-transparent"></div>
+            <div class="max-w-6xl mx-auto relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+                    <div class="relative">
+                        <div class="absolute -top-10 -left-10 w-64 h-64 bg-blood/5 rounded-full blur-3xl"></div>
+                        <div class="relative border border-silver/10 bg-gradient-to-br from-coal to-black p-8 backdrop-blur-sm">
+                            <div class="text-blood text-sm tracking-widest font-bold mb-4">— OUR PHILOSOPHY</div>
+                            <h2 class="text-5xl font-bold mb-8 leading-tight">
+                                <span class="text-white">SOUND FROM THE</span>
+                                <br>
+                                <span class="bg-gradient-to-r from-blood to-neon bg-clip-text text-transparent">SHADOWS</span>
+                            </h2>
+                            <p class="text-silver/70 mb-6 leading-relaxed">
+                                We are a clandestine collective of sound designers, field recordists, and sonic architects operating from hidden studios across Berlin, Tokyo, and Detroit.
+                            </p>
+                            <p class="text-silver/70 mb-8 leading-relaxed">
+                                Each sample is forged in darkness—capturing the grit of urban decay, the pulse of underground movements, and the tension of nocturnal cityscapes. 
+                            </p>
+                            <div class="flex flex-wrap gap-4 mb-8">
+                                <div class="bg-black/50 border border-silver/10 px-4 py-2 rounded">
+                                    <div class="text-blood text-2xl font-bold">500+</div>
+                                    <div class="text-silver/50 text-xs">ARTISTS</div>
+                                </div>
+                                <div class="bg-black/50 border border-silver/10 px-4 py-2 rounded">
+                                    <div class="text-neon text-2xl font-bold">2.1M</div>
+                                    <div class="text-silver/50 text-xs">DOWNLOADS</div>
+                                </div>
+                                <div class="bg-black/50 border border-silver/10 px-4 py-2 rounded">
+                                    <div class="text-white text-2xl font-bold">47</div>
+                                    <div class="text-silver/50 text-xs">RELEASES</div>
+                                </div>
+                            </div>
+                            <a href="#" class="inline-flex items-center gap-3 text-white hover:text-blood border border-silver/20 hover:border-blood px-8 py-4 rounded-full transition-all duration-300 group">
+                                <span>READ OUR MANIFESTO</span>
+                                <i data-feather="arrow-up-right" class="w-5 h-5 group-hover:rotate-45 transition-transform"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="relative">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="space-y-6">
+                                <div class="bg-gradient-to-br from-coal to-black border border-silver/10 p-6 rounded-2xl hover:border-neon/30 transition-all duration-500 hover:-translate-y-2">
+                                    <i data-feather="mic" class="w-8 h-8 text-blood mb-4"></i>
+                                    <h3 class="text-white font-bold mb-2">FIELD RECORDING</h3>
+                                    <p class="text-silver/60 text-sm">Raw captures from abandoned factories, subways, and rain‑soaked streets.</p>
+                                </div>
+                                <div class="bg-gradient-to-br from-coal to-black border border-silver/10 p-6 rounded-2xl hover:border-neon/30 transition-all duration-500 hover:-translate-y-2">
+                                    <i data-feather="cpu" class="w-8 h-8 text-neon mb-4"></i>
+                                    <h3 class="text-white font-bold mb-2">DIGITAL DESIGN</h3>
+                                    <p class="text-silver/60 text-sm">Cutting‑edge synthesis techniques for futuristic textures.</p>
+                                </div>
+                            </div>
+                            <div class="space-y-6 mt-12">
+                                <div class="bg-gradient-to-br from-coal to-black border border-silver/10 p-6 rounded-2xl hover:border-blood/30 transition-all duration-500 hover:-translate-y-2">
+                                    <i data-feather="layers" class="w-8 h-8 text-crimson mb-4"></i>
+                                    <h3 class="text-white font-bold mb-2">MODULAR SESSIONS</h3>
+                                    <p class="text-silver/60 text-sm">Eurorack improvisations captured in real‑time for organic movement.</p>
+                                </div>
+                                <div class="bg-gradient-to-br from-coal to-black border border-silver/10 p-6 rounded-2xl hover:border-blood/30 transition-all duration-500 hover:-translate-y-2">
+                                    <i data-feather="shield" class="w-8 h-8 text-white mb-4"></i>
+                                    <h3 class="text-white font-bold mb-2">EXCLUSIVE ACCESS</h3>
+                                    <p class="text-silver/60 text-sm">Members‑only content and early releases for the inner circle.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="absolute bottom-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-neon to-transparent"></div>
+        </section>
+>
+        <!-- Newsletter - Dark CTA -->
+        <section class="py-40 px-4 relative overflow-hidden">
+            <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/black-paper.png')] opacity-30"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-transparent via-black/50 to-black"></div>
+            <div class="max-w-4xl mx-auto relative z-10 text-center">
+                <div class="inline-block px-6 py-2 bg-gradient-to-r from-blood/20 to-neon/20 border border-silver/10 rounded-full mb-8 backdrop-blur-sm">
+                    <span class="text-silver/80 text-sm tracking-widest">JOIN THE UNDERGROUND</span>
+                </div>
+                <h2 class="text-5xl md:text-7xl font-bold mb-8 tracking-tight">
+                    <span class="text-white">STAY IN THE</span>
+                    <br>
+                    <span class="bg-gradient-to-r from-blood via-neon to-crimson bg-clip-text text-transparent">SHADOWS</span>
+                </h2>
+                <p class="text-silver/60 text-xl mb-12 max-w-2xl mx-auto leading-relaxed">
+                    Get exclusive access to secret drops, artist collabs, and free sound packs before anyone else.
+                </p>
+                <form class="flex flex-col sm:flex-row gap-4 max-w-2xl mx-auto mb-8">
+                    <div class="flex-grow relative">
+                        <input type="email" placeholder="YOUR EMAIL ADDRESS" class="w-full px-8 py-5 bg-black/50 border border-silver/20 focus:border-blood focus:outline-none text-white rounded-full placeholder-silver/30 font-bold tracking-widest text-sm">
+                        <i data-feather="mail" class="absolute right-6 top-1/2 -translate-y-1/2 w-5 h-5 text-silver/40"></i>
+                    </div>
+                    <button type="submit" class="bg-gradient-to-r from-blood to-crimson hover:from-crimson hover:to-blood text-white px-12 py-5 font-bold tracking-widest rounded-full transition-all duration-300 hover:scale-105 shadow-xl shadow-blood/20">
+                        SUBSCRIBE
+                    </button>
+                </form>
+                <p class="text-silver/40 text-xs tracking-widest">
+                    NO SPAM. ONLY DARKNESS. UNSUBSCRIBE ANYTIME.
+                </p>
+            </div>
+        </section>
+    </main>
+><custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+<script src="https://huggingface.co/deepsite/deepsite-badge.js"></script>
+</body>
+</html>
